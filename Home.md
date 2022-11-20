@@ -5,5 +5,5 @@ If you have any tips, please message me, and hopefully. It will work as you inte
 So, for now.
 Bye and thanks for visiting
 
-Discord:herb0#9287
-Discord #2:Cow 0#7378
+Discord: herb0#9287
+Discord #2: Cow 0#7378
